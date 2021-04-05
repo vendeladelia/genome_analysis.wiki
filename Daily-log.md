@@ -1,0 +1,1 @@
+A daily look for each day of work.
