@@ -1,1 +1,1 @@
-Aim of project
+Project plan for the lab in Genome Analysis. 
