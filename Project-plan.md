@@ -20,3 +20,6 @@ The next checkpoint is the 28th of April and until then the synteny comparison t
 
 The last checkpoint is the 4th of May and until this all analysis should be done, meaning the differential expression analysis should have been performed. 
 
+**Data management plan**
+
+The plan is to structure the data in three main folders: analyses, code and data. In the analyses folder there will be subfolder containing the outputs from each analysis, one for the genome assembly (containing subfolders for assembly evaluation and structural/functional annotation), one for the synteny comparison, one for reads preprocessing, one for RNA-seq alignment against the genome and one for te differential expression analysis. In the code folder, all codes (scripts) used to perform all of the analyses will be stored. In the data folder, all raw data and metadata will be stored. 
