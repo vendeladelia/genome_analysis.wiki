@@ -7,3 +7,8 @@ I finished my project plan as far as I could for now. I also connected my genome
 `cd genome_analysis/data/raw_data/`
 
 `ln -s /proj/g2021012/1_Zhang_2017/*`
+
+
+**Friday 9/4**
+
+I wrote a script for the genome assembly with Canu and submitted it to Snowy. I also started a script for the quality control of the RNA-seqs with FastQC.
