@@ -12,3 +12,21 @@ I finished my project plan as far as I could for now. I also connected my genome
 **Friday 9/4**
 
 I wrote a script for the genome assembly with Canu and submitted it to Snowy. I also started a script for the quality control of the RNA-seqs with FastQC.
+
+
+**Wednesday 14/4**
+
+I modified the script for the quality control of the RNA-seqs and ran it for the RNA-seqs in BH. Then I created the script for the assembly evaluation with QUAST and ran it. Then I created the script for the structural and functional annotation with Prokka and ran it. Lastly, I created the script for the synteny comparison with a related genome and ran it. 
+
+To be able to run QUAST a reference genome was needed. The reference genome was achieved with the following commands:
+
+`wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/120/755/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz`
+
+`wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/120/755/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.gff.gz`
+
+
+To do the synteny comparison, NCBI's Taxonomy browser was used to find a closely related species. Enterococcus faecalis was chosen and its genome was downloaded with the following commands:
+
+`wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/GCF_000393015.1_Ente_faec_T5_V1_genomic.fna.gz`
+
+`wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/GCF_000393015.1_Ente_faec_T5_V1_genomic.gff.gz`
