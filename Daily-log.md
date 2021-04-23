@@ -30,3 +30,13 @@ To do the synteny comparison, NCBI's Taxonomy browser was used to find a closely
 `wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/GCF_000393015.1_Ente_faec_T5_V1_genomic.fna.gz`
 
 `wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/393/015/GCF_000393015.1_Ente_faec_T5_V1/GCF_000393015.1_Ente_faec_T5_V1_genomic.gff.gz`
+
+
+**Tuesday 20/4**
+
+I wrote a script for using trimmomatic and ran it on one of the already trimmed, paired RNA-Seq reads to see if there was a significant difference. A higher treshold for quality was set, and indeed the reads was trimmed a little when checked with FastQC. However, I decided to use the provided trimmed reads since the trimming was so little. 
+
+
+**Friday 23/4**
+
+I wrote three scripts for the alignment of the RNA-Seqs to the assembled genome with BWA. First one script was created for creating an index. Then two scripts were created for the actual analysis. 
