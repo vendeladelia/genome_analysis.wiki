@@ -40,3 +40,18 @@ I wrote a script for using trimmomatic and ran it on one of the already trimmed,
 **Friday 23/4**
 
 I wrote three scripts for the alignment of the RNA-Seqs to the assembled genome with BWA. First one script was created for creating an index. Then two scripts were created for the actual analysis. 
+
+
+** Wednesday 28/4**
+
+Worked with the script for the HTSeq analysis. Struggled a bit with getting everything right.
+
+
+**Thursday 29/4**
+
+Finished the script for HTSeq analysis. Did the mistake to send all three files for the BH analysis together and the three files for the Serum analysis together. To make these work in the DESeq script, these were manualy split up into six separate files to easier be able to create a data frame. Also worked on the DESeq script, struggled a lot to understand how this worked.
+
+
+**Monday 3/5**
+
+Finished and sent the script for the DESeq analysis and received the results from the differential expression analysis and these looked very promising. 
