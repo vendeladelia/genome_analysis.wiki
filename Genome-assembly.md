@@ -18,7 +18,7 @@ Contigs consists of unitigs. A unitig is a assembled set of overlapping fragment
 
 
 **- What is the difference between a ‘contig’ and a ‘scaffold’?**
-A scaffold instead consist of contigs that span over an even longer interval and may have an even shorter confidence. They may have gaps in the sequence. (2)
+A scaffold instead consist of contigs that span over an even longer interval and may have a lower confidence. They may have gaps in the sequence. (2)
 
 
 **- What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small k-mer? And a big k-mer?**
