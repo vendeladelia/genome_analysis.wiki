@@ -14,11 +14,11 @@ From the article they found the chromosome of 2.765 million nt along with six pl
 
 
 **- What is the difference between a ‘contig’ and a ‘unitig’?**
-Contigs consists of unitigs. A unitig is a assembled set of overlapping fragments which have no competing choices. They are therefore a very high confidence assemble. Contigs instead consist of multiple unitigs assembled into a longer sequence but has a lower confidence. (2)
+Contigs consists of unitigs. A unitig is a assembled set of overlapping fragments which have no competing choices. They are therefore a very high confidence assemble. Contigs instead consist of multiple unitigs assembled into a longer sequence but has a lower confidence. However, they are still a contigous sequence, therefore the name contigs. (2)
 
 
 **- What is the difference between a ‘contig’ and a ‘scaffold’?**
-A scaffold instead consist of contigs that span over an even longer interval and may have an even shorter confidence. (2)
+A scaffold instead consist of contigs that span over an even longer interval and may have an even shorter confidence. They may have gaps in the sequence. (2)
 
 
 **- What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small k-mer? And a big k-mer?**
