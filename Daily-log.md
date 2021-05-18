@@ -55,3 +55,8 @@ Finished the script for HTSeq analysis. Did the mistake to send all three files 
 **Monday 3/5**
 
 Finished and sent the script for the DESeq analysis and received the results from the differential expression analysis and these looked very promising. 
+
+
+**Monday 17/5**
+
+Performed the QUAST evaluation again but with the correct reference genome, the last one was a different strain. Also performed MUMmerplot with this genome. 
