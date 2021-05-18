@@ -1,5 +1,7 @@
 For the assembly evaluation, two different software where used, Quast and MUMmerplot. Quast gives valuable assembly statistics such as the N50 statistic when comparing the assembly to a reference genome while MUMmerplot outputs a dot-plot that compares the assembly with a reference genome. The reference genome was chosen to be the assembly that was created in the article this project builds on, and was achieved from ncbi with the following commands:
+
 `wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/750/885/GCF_001750885.1_ASM175088v1/ GCF_001750885.1_ASM175088v1_genomic.fna.gz`
+
 `wget ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/750/885/GCF_001750885.1_ASM175088v1/ GCF_001750885.1_ASM175088v1_genomic.gff.gz`
 
 
