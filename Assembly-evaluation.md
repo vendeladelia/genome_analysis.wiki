@@ -14,7 +14,7 @@ The dot-plot above was achieved from MUMmerplot. This clearly shows that for our
 
 **What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)**
  
-N50 is measure for how fragmented the assembly is. The definition is that N50 is the contig lengths such that if contigs of that length or longer is used, then these sum up to 50% of the bases in the assembly. It is a good idea to also compare this value to the length of the actual genome to get a better idea for if the value is high or low. N90 is the same thing as N50, but instead this is for 90% of the bases. These values gives a good measure for if the assembly is fragmented, and therefore may have a lower confidence. For this assembly, a very high N50 value in comparison to total size of the genome and a high genome fraction value was obtained, and these are good measures to indicate that this is a good assembly since it is clear to see that most (94%) of our assembly aligned to the reference. 
+N50 is measure for how fragmented the assembly is. The definition is that N50 is the contig lengths such that if contigs of that length or longer is used, then these sum up to 50% of the bases in the assembly.(1) It is a good idea to also compare this value to the length of the actual genome to get a better idea for if the value is high or low. N90 is the same thing as N50, but instead this is for 90% of the bases.(1) These values gives a good measure for if the assembly is fragmented, and therefore may have a lower confidence. For this assembly, a very high N50 value in comparison to total size of the genome and a high genome fraction value was obtained, and these are good measures to indicate that this is a good assembly since it is clear to see that most (94%) of our assembly aligned to the reference. 
 
 **How does your assembly compare with the reference assembly? What can have caused the differences?**
 
@@ -23,3 +23,7 @@ My assembly is longer (3153598 bp) than the reference assembly (2705529 bp). Thi
 **Why do you think your assembly is better/worse than the public one?**
 
 As discussed in the last question, this is probably due to that more data was used in the reference. By first assembling the PacBio reads, and then using Illumina and Nanopore to close the gaps in the assembly, more coherent contigs could be achieved. Also, three difference assemblers were used instead of one, which could also increase the quality of the assembly.
+
+
+**References**
+1. Course material
