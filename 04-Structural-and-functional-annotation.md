@@ -33,4 +33,4 @@ If we provide the same genome to two annotation softwares, in an ideal case wher
 
 **References**
 1.	Seemann T. Prokka: rapid prokaryotic genome annotation. Bioinformatics. 2014 Jul 15;30(14):2068-9. doi: 10.1093/bioinformatics/btu153. Epub 2014 Mar 18. PMID: 24642063.
-2.	Course material, Lecture "Annotation 2"
+2.	Course material, Lecture "Annotation 2", 2021-04-19
