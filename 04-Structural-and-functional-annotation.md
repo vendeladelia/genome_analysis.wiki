@@ -1,4 +1,4 @@
-The structural an functional annotations was performed with Prokka, just as in the article. The output from the annotation was that 3126 coding sequences (CDS) could be found, 18 rRNAs, 70 tRNAs and 1 tmRNA. 
+The structural an functional annotations was performed with Prokka, just as in the article. The code for running Prokka is in the script "04_annotation_prokka.sh". The output from the annotation was that 3126 coding sequences (CDS) could be found, 18 rRNAs, 70 tRNAs and 1 tmRNA. 
 
 **Questions**
 
@@ -19,7 +19,7 @@ One reason for this is that eukaryotes have introns and exons an alternative spl
 
 **How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?**
 
-1361 genes in the annotation is annotated as hypothetical proteins. This is due to that the software can not find any related proteins in the databases it uses to match against (for example UniProt and RefSeq)(1). This is 44% of our CDS, so this is a lot. One way to tackle this is to perform a better assembly, for example also use the Nanopore and Illumina reads for further verifying the assembly. If we provide a better assembly to Prokka, then we will also probably receive a better annotation since a lot of gaps in the assembly will be closed, and it is more likely to be correct. Another way could be to compare with a curated, annotated genome to see if there is some annotated genes there that has been annotated as hypothetical proteins.
+1361 genes in the annotation is annotated as hypothetical proteins. This was found by running the command `grep 'hypothetical protein' annotation.faa | wc -l` where 'annotation.faa is our annotation file containing all fasta sequences of the annotations. The reson to why these are annotated as hypothetical proteins is due to that the software can not find any related proteins in the databases it uses to match against (for example UniProt and RefSeq)(1). This is 44% of our CDS, so this is a lot. One way to tackle this is to perform a better assembly, for example also use the Nanopore and Illumina reads for further verifying the assembly. If we provide a better assembly to Prokka, then we will also probably receive a better annotation since a lot of gaps in the assembly will be closed, and it is more likely to be correct. Another way could be to compare with a curated, annotated genome to see if there is some annotated genes there that has been annotated as hypothetical proteins.
 
 
 **How can you evaluate the quality of the obtained functional annotation?**
