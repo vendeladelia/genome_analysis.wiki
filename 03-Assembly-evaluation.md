@@ -28,4 +28,4 @@ As discussed in the last question, this is probably due to that more data was us
 
 
 **References**
-1. Course material
+1. Course material, Lecture "de novo DNA assembly algorithms", 2021-04-07
