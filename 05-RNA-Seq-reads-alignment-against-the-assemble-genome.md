@@ -31,7 +31,11 @@ This information was only obtained for one of the replicates in BH and one of th
 
 ![Coverage plot of one replicate in BH](https://github.com/vendeladelia/genome_analysis/blob/main/BH72_depthplot.png)
 
+Coverage plot of one replicate in BH
+
 ![Coverage plot of one replicate in Serum](https://github.com/vendeladelia/genome_analysis/blob/main/Serum69_depth.png)
+
+Coverage plot of one replicate in Serum
 
 We can see that the coverage varies a lot across the genome, both withing one sample but also between the samples. The reason to why it differs so much across the genome is probably because different genes are expressed in different amounts depending on how much of them the cell needs. Another reason to it varying is probably also due to that all positions are not expressed at all since they are not genes. If they are not genes, but for example regulatory elements or non-functional DNA, they are not expressed and no RNA reads will map back to them. It is also possible, since we are looking at Illumina data, that the reads might be too short to be able to span a whole gene, and therefore will not be able to map against it. 
 
