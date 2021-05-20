@@ -28,6 +28,7 @@ For the three replicates in BH the percentages of reads not mapping to genes wer
 **What do you interpret from your read coverage differences across the genome?**
 
 This information was only obtained for one of the replicates in BH and one of the replicates in Serum to get examples of how it looks. First, samtools depth was run for the files which outputs the coverage at each position of the genome. The coverage was then plotted against the positions in the genome for the 90000 first positions, just to get an overview how it looks. The following plots were obtained:
+
 Coverage plot of one replicate in BH
 
 ![Coverage plot of one replicate in BH](https://github.com/vendeladelia/genome_analysis/blob/main/BH72_depthplot.png)
