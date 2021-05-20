@@ -43,3 +43,15 @@ We can see that the coverage varies a lot across the genome, both withing one sa
 **Do you see big differences between replicates?** 
 
 If we look at the values for how much of the reads have been mapped against the genomes, we see that the values are very similar with percentages around 93%. So no, there are no big differences between replicates which is also what is expected. 
+
+
+**Samtools question**
+
+**What is the structure of a SAM file, and how does it relate to a BAM file?**
+
+SAM stands for Sequence Alignment/Map format. It stores information from any type of alignment. These are very large files and therefore BAM files are often used instead since they are binary compressed SAM files and therefore much smaller but still contain the same information.(1) 
+
+
+**References**
+
+1. Course material, Lecture “DNA mapping and SNP calling”, 2021-04-28
