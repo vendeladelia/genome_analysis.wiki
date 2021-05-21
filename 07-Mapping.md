@@ -22,7 +22,7 @@ This information was obtained by first running samtools stats on all six output 
 
 **How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?**
 
-For the three replicates in BH the percentages of reads not mapping to genes were 11.38%, 11.02%, 11.43%. For the three replicates in Serum the percentages of reads not mapping to genes were 21.86%, 20.97%, 21.77%. So there are a significant amount of reads not mapping to genes. This might be because these reads are not genes, but for example regulatory RNAs
+For the three replicates in BH the percentages of reads not mapping to genes were 11.38%, 11.02%, 11.43%. For the three replicates in Serum the percentages of reads not mapping to genes were 21.86%, 20.97%, 21.77%. So there are a significant amount of reads not mapping to genes. This might be because these reads are not genes, but for example regulatory RNAs or that the assembly is not good enough in the genes that the RNA should be mapped against. It is also prossible that the RNA migh be mapped wrongly and to a position it should not be mapped to.
 
 
 **What do you interpret from your read coverage differences across the genome?**
