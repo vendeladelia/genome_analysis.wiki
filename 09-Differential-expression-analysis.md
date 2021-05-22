@@ -1,5 +1,14 @@
 For the Differential expression analys, DESeq2 in R was used. First, the two files containing the counts for the three replicates for BH and Serum were split resulting in six files, each containing the counts for one replicate. This information, together with additional, hard coded information about type of each sample, was used to create a DESeq Data Set which was then used to perform the differential expression analysis. After this, both an MA plot and a volcano plot was produced. In the MA plot, red dots refers to hits having a p-value lower than 0.05. In the volcano plot, red dots are hits with a p-value lower than 0.05 and a absolute value log2 fold change higher than 1 (meaning the difference in the expression being at least halved or doubled). Lastly, a table was achieved filtered for absolute value of log2 fold change >1 and p-value <0.05 and ordered after fold change. The table contained the gene IDs which could be used to identify which gene it is by searching the genome annotation. For complete code, see the script “09_DESeq_analysis.r”.
+
 From the plots it is possible to see that we have significant changes in the expression, and especially that multiple genes are very upregulated in Serum since we have some very high values of log2 fold change.  
+
+Volcano plot
+
+![](https://github.com/vendeladelia/genome_analysis/blob/main/DESeq_plot.png)
+
+MA plot
+
+![](https://github.com/vendeladelia/genome_analysis/blob/main/DESeq_plotMA_p0.05.png)
   
 From the table we see that all of the p-values are very low, therefore it is determined that the hits are statistically significant. The ten most upregulated genes in the analysis are summarized in the table below:
 
