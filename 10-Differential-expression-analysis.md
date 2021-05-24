@@ -23,6 +23,8 @@ From this table, a cluster was found involved in acyl carrier protein, indicatin
 
 In conclusion, the same cluster of purine synthesis involved genes was found highly expressed in this study, just as in the article. 1292 genes was found differently expressed when filtered with an absolute value of log2 fold change of at least 1 and a p-value of maximum 0.05. This means that 40.18% of genes were differently expressed. When the p-value was lowered to 0.00001, this percentage was 36.67%.
 
+In the article, four more genes (manZ, manY, pyrF, pyrK) were identified as important for the bacteria to survive in serum. However it was not stated if they were found upregulated or not. Therefore, these genes were also searched for in this project. Interestingly, manY was not found at all in the annotation. This indicates that our assembly is far from perfect and that there have probably been multiple misassembles leading to genes not being annotated. manZ was found in the annotation. However, in the differential expression analysis it had a log2 fold change of -0.278 and a p-value of 0.441. Therefore, it did not find any significant difference in expression between the two media. pyrF and pyrK were both found in the annotation and in the differential expression analysis, both with fold changes of around 1 and p-values of size around 10^-20. Therefore it can be concluded that both of these genes are approximately doubly expressed in serum, also indicating that they are important for the bacteria.
+
 
 **Questions**
 
