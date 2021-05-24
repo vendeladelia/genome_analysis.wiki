@@ -27,15 +27,17 @@ For the three replicates in BH the percentages of reads not mapping to genes wer
 
 **What do you interpret from your read coverage differences across the genome?**
 
-This information was only obtained for one of the replicates in BH and one of the replicates in Serum to get examples of how it looks. First, samtools depth was run for the files which outputs the coverage at each position of the genome. The coverage was then plotted against the positions in the genome for the 90000 first positions, just to get an overview how it looks. The following plots were obtained:
+This information was only obtained for one of the replicates in BH and one of the replicates in Serum to get examples of how it looks. First, samtools depth was run for the files which outputs the coverage at each position of the genome with the following commands:
 
-Coverage plot of one replicate in BH
+`samtools depth -o ~/genome_analysis/analyses/07_bwa_alignment/BH_sampe/72_depth.tsv`
 
-![Coverage plot of one replicate in BH](https://github.com/vendeladelia/genome_analysis/blob/main/BH72_depthplot.png)
+`samtools depth -o ~/genome_analysis/analyses/07_bwa_alignment/Serum_sampe/69_depth.tsv`
 
-Coverage plot of one replicate in Serum
+The coverage was then plotted against the positions in the genome for the 100 000 first positions with the script "07_coverage_ploting.sh", just to get an overview how it looks. The following plots were obtained:
 
-![Coverage plot of one replicate in Serum](https://github.com/vendeladelia/genome_analysis/blob/main/Serum69_depth.png)
+![Coverage plot of one replicate in BH](https://github.com/vendeladelia/genome_analysis/blob/main/BH_coverage.png)
+
+![Coverage plot of one replicate in Serum](https://github.com/vendeladelia/genome_analysis/blob/main/Serum_coverage.png)
 
 We can see that the coverage varies a lot across the genome, both withing one sample but also between the samples. The reason to why it differs so much across the genome is probably because different genes are expressed in different amounts depending on how much of them the cell needs. Another reason to it varying is probably also due to that all positions are not expressed at all since they are not genes. If they are not genes, but for example regulatory elements or non-functional DNA, they are not expressed and no RNA reads will map back to them. It is also possible, since we are looking at Illumina data, that the reads might be too short to be able to span a whole gene, and therefore will not be able to map against it. 
 
