@@ -8,7 +8,7 @@ For the assembly evaluation, two different software where used, Quast and MUMmer
 From Quast we achieved some valuable information, for example that the genome fraction that was managed to be aligned to the reference genome was 94%. This is a high value and gave the confidence that the achieved assembly was good. Also, the N50 value was 2775628, indicating that we have very long contigs in our alignment and that it is not split in small pieces. This value can be compared to the reference genome length, which is 2705529. So this indicates that we have very long contigs and not a fragmented alignment. This also increases the confidence of the assembly in comparison to the reference. 
 
 
-![Dot-plot from MUMmerplot](https://github.com/vendeladelia/genome_analysis/blob/main/analyses/03_assembly_eval_mummerplot/corr_ref_assembly_subplots.png)
+![Dot-plot from MUMmerplot](https://github.com/vendeladelia/genome_analysis/blob/main/corr_ref_assembly_subplots.png)
 
 The dot-plot above was achieved from MUMmerplot. This clearly shows that for our first and longest contig (which is our chromosome, thus could be seen as the most important contig) was very well aligned to the whole reference genome since there is a long straight line in the middle. The line at the bottom left is in reality connected to the long one, but due to the assembly starting at a different point then the reference, it becomes split in the dot plot. There is also nice alignments to the other contigs, and the conclusion can be drawn that the assembly is good in comparison to the assembly created in the article.
 
